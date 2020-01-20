@@ -1,5 +1,15 @@
 Some tips when using Git
 
+# Commonly used bash commands for Git
+
+See [Git-commands](https://github.com/joshnh/Git-Commands)
+
+# Branches
+
+## Switching/Creating new Branches
+
+See [Atlassian page](https://www.atlassian.com/git/tutorials/using-branches/git-checkout)
+
 # Issues/Pull Requests
 
 ## Referencing an Issue/Commit/Pull Request

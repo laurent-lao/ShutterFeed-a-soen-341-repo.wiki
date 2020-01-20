@@ -10,6 +10,10 @@ See [Git-commands](https://github.com/joshnh/Git-Commands)
 
 See [Atlassian page](https://www.atlassian.com/git/tutorials/using-branches/git-checkout)
 
+## Set new upstream
+
+`git push --set-upstream origin <branchName>`
+
 # Issues/Pull Requests
 
 ## Referencing an Issue/Commit/Pull Request

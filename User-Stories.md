@@ -1,1 +1,3 @@
-The user stories of our application
+The user stories of our application:
+
+**User Story 1: Upload Pictures**

@@ -1,1 +1,0 @@
-As a user, I want to be able to comment on a picture to let others know how I feel about the picture. This will send a notification to the user who posted the picture.

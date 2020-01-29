@@ -14,5 +14,5 @@ As a user, I want to be able to comment on a picture to let others know how I fe
 
 As a user, I would like to keep up with other users' feeds by following their accounts on the platform. Similarly, I would want other users to be able to follow me on the platform. I would like to get notified when a user starts following me and vice versa.
 
-**[User Story 4 (Additional Feature): Stories](#24)**
+**[User Story 4 (Additional Feature): Stories](https://github.com/CamilBouzidi/-REDACTED-a-SOEN-341-Repo/issues/24)**
 As a user, I would like to be able to upload pictures that would disappear after a day, separately from my main feed of pictures (say, in my Story). That way, I would still be able to update my followers on my day-to-day life without compromising the aesthetic or themes of my feed.

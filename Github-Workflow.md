@@ -1,4 +1,4 @@
-See also [Git help](Git-Help) and [Wiki help](Wiki-Help)
+_See also [Git help](Git-Help) and [Wiki help](Wiki-Help)_
 
 This page will serve as a guide to produce a streamlined process for the use of Github's features.
 

@@ -10,4 +10,4 @@ As a user, I want to be able to comment on a picture to let others know how I fe
 
 **User Story 3: Follow other users** 
 
-As a user, I would like to keep up with other users' feeds by following their account on the platform. Similarly, I would want other users to be able to follow me on the platform.
+As a user, I would like to keep up with other users' feeds by following their accounts on the platform. Similarly, I would want other users to be able to follow me on the platform. I would like to get notified when a user starts following me and vice versa.

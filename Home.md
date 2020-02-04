@@ -1,8 +1,8 @@
 **Welcome to the -REDACTED-a-SOEN-341-Repo wiki!**
 
-[Meeting Minutes](meeting-minutes)
+[Meeting Minutes](/meeting-minutes/meeting-minutes)
 
-[User Stories](user-stories)
+[User Stories](/documentation/user-stories)
 
 ### Useful Information
 

@@ -1,15 +1,15 @@
 **Welcome to the -REDACTED-a-SOEN-341-Repo wiki!**
 
-[Meeting Minutes](/meeting-minutes/meeting-minutes)
+[Meeting Minutes](meeting-minutes)
 
-[User Stories](/documentation/user-stories)
+[User Stories](user-stories)
 
 ### Useful Information
 
 [Github Workflow](Github-Workflow)
 
-[TA Time Slot](https://github.com/CamilBouzidi/-REDACTED-a-SOEN-341-Repo/wiki/TA-Time-Slot)
+[TA Time Slot](TA-Time-Slot)
 
-[Git Help](https://github.com/CamilBouzidi/-REDACTED-a-SOEN-341-Repo/wiki/Git-Help)
+[Git Help](Git-Help)
 
-[Wiki Help](https://github.com/CamilBouzidi/-REDACTED-a-SOEN-341-Repo/wiki/Wiki-Help)
+[Wiki Help](Wiki-Help)

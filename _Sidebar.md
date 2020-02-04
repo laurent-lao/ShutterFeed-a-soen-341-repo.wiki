@@ -1,5 +1,5 @@
-* [Wiki Home](/Home)
+* [Wiki Home](Home)
 
-* [About this Project](/about)
+* [About this Project](about)
 
-* [Github Workflow](/Github-Workflow)
+* [Github Workflow](Github-Workflow)

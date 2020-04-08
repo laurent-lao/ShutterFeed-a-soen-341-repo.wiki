@@ -9,5 +9,3 @@ If you're coming from the Github wiki, see our [Docsify page](https://docs-shutt
 [Github Workflow](Github-Workflow)
 
 [Git Help](Git-Help)
-
-[Wiki Help](Wiki-Help)
